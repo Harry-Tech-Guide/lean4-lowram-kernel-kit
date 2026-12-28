@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Lean 4 Low-RAM Agent & GMP-Bitset Kernel Reflection Starter Kit"
+message: "If you use this starter kit or reflection pattern, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Harry"
+    email: "Jx81221@gmail.com"
+    affiliation: "Independent Researcher, China"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: Apache-2.0
+repository-code: "https://github.com/Harry-Tech-Guide/lean4-lowram-kernel-kit"
+keywords:
+  - "Lean 4"
+  - "Proof by Reflection"
+  - "GMP Bitsets"
+  - "Formal Verification"
+  - "Dual-Kernel Verification"
+  - "nanoda"
+  - "MCP"
+abstract: >-
+  A standalone, zero-Mathlib Lean 4 (v4.35.0) starter kit extracting the
+  16 GB consumer-RAM Lake build runners, lean-lsp MCP proving rules,
+  Palomar/comparator zero-import Challenge/Solution trust boundary, and
+  zero-native_decide @Nat.rec CPS GMP-bitset kernel reflection engine
+  (with theorem-boundary WHNF cache checkpointing and nanoda cross-kernel
+  literal safety) developed for PALOMAR-2026-11-20-000011.
+references:
+  - type: software
+    title: "The Four Color Theorem (Combinatorial and Topological R^2) in Lean 4"
+    authors:
+      - family-names: "Wang"
+        given-names: "Harry"
+    year: 2026
+    doi: "10.5281/zenodo.25704050"
+    url: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-20-000011&version=2"

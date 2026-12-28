@@ -1,0 +1,12 @@
+/.lake
+/build
+*.olean
+*.olean.server
+*.olean.private
+*.ilean
+*.ir
+*.c
+*.trace
+__pycache__/
+.DS_Store
+Thumbs.db
