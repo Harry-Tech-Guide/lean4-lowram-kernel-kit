@@ -1,5 +1,6 @@
 # Lean 4 Low-RAM Agent & GMP-Bitset Kernel Reflection Starter Kit
 
+[![Verify Lean 4 Proofs](https://github.com/Harry-Tech-Guide/lean4-lowram-kernel-kit/actions/workflows/verify.yml/badge.svg)](https://github.com/Harry-Tech-Guide/lean4-lowram-kernel-kit/actions/workflows/verify.yml)
 [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35.0-blue)](https://github.com/leanprover/lean4)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero_(prelude_only)-brightgreen)](#repository-architecture)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -70,6 +71,7 @@ lean4-lowram-kernel-kit/
 │   ├── build_safe.ps1 / .sh       # Sequential 2-core low-priority target builder
 │   ├── verify_fast.ps1 / .sh      # 4-stage source, parity, build & axiom audit
 │   └── AxiomCheck.lean            # Transitive `#print axioms` harness
+├── .github/workflows/verify.yml   # Zero-dependency GitHub Actions proof & axiom CI
 └── .agents/
     ├── rules/AGENTS.md            # Always-on MCP-first & low-RAM rules
     └── skills/lean-mcp-proving/   # Interactive 4-step `lean-lsp` proving workflow
@@ -131,7 +133,7 @@ pauses immediately in Lean 4's C++ kernel (whose `reduce_nat` fast-path checks w
 2. **Update `theorem_names` in `comparator.json`** to list your target theorem identifiers.
 3. **Build your CPS GMP evaluator in `KernelKit/`** inside `noncomputable section` using `letStrictNat`, `StrictBox`, `selectNatLit`, and tail-recursive `@Nat.rec` loops.
 4. **Prove bit-exact refinement in `KernelKit/`** using `letStrictNat_eq` (`rfl`) + `Nat.testBit` lemmas, and place your checkpointed `by kernel_rfl` certificates in `Solution.lean`.
-5. **Add non-vacuity and boundary-sharpness tests in `SanityChecks.lean`** and run `scripts/verify_fast.ps1` (or `scripts/verify_fast.sh`).
+5. **Add non-vacuity and boundary-sharpness tests in `SanityChecks.lean`**, update `<owner>/<repo>` in the CI badge URL at the top of `README.md`, and run `scripts/verify_fast.ps1` (or `scripts/verify_fast.sh`).
 
 ---
 
